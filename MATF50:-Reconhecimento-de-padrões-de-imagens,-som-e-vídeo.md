@@ -15,5 +15,18 @@
 
 ### Tópicos
 * Introdução ao reconhecimento de padrões em imagens
-* Avanços na área nos últimos anos
-* 
+* Avanços recentes na área de reconhecimento de padrões
+* Breve história do processamento digital de imagens
+* Definição da área
+* Tipos de problemas encontrados
+* Classificação de padrões em imagens
+* Transformações de imagens
+* Filtragem espacial
+
+
+## Aula 02
+### Leituras recomendadas 
+
+### Vídeos recomendados
+
+### Tópicos
