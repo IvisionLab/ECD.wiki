@@ -22,11 +22,4 @@
 * Classificação de padrões em imagens
 * Transformações de imagens
 * Filtragem espacial
-
-
-## Aula 02
-### Leituras recomendadas 
-
-### Vídeos recomendados
-
-### Tópicos
+* Prática de programação com Python
