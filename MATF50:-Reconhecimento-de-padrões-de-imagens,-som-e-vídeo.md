@@ -11,7 +11,7 @@
 [Image convolution](http://aishack.in/tutorials/image-convolution-examples/)
 
 ### Vídeos recomendados
-[Computer Vision with Intel](https://www.youtube.com/watch?v=FZZD4FCvO9c)
+[Computer Vision with Intel - Siraj Raval](https://www.youtube.com/watch?v=FZZD4FCvO9c)
 
 ### Tópicos
 * Introdução ao reconhecimento de padrões em imagens
