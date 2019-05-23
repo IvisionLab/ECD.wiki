@@ -2,6 +2,8 @@
 ### Leituras recomendadas 
 [Computer Vision: An Introduction](https://medium.com/@saurabhmishra_8381/computer-vision-an-introduction-42259bd67be6)
 
+[Brief history of computer vision](https://hackernoon.com/a-brief-history-of-computer-vision-and-convolutional-neural-networks-8fe8aacc79f3)
+
 [Basic image processing tutorial](https://medium.com/@mrolarik/basic-image-processing-tutorial-88be64dca19d)
 
 [Image Pre-processing](https://towardsdatascience.com/image-pre-processing-c1aec0be3edf)
