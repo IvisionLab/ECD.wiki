@@ -6,7 +6,14 @@
 
 [Image Pre-processing](https://towardsdatascience.com/image-pre-processing-c1aec0be3edf)
 
+[Image Kernels](http://setosa.io/ev/image-kernels/)
+
+[Image convolution](http://aishack.in/tutorials/image-convolution-examples/)
+
 ### Vídeos recomendados
 [Computer Vision with Intel](https://www.youtube.com/watch?v=FZZD4FCvO9c)
 
-Tópicos
+### Tópicos
+* Introdução ao reconhecimento de padrões em imagens
+* Avanços na área nos últimos anos
+* 
