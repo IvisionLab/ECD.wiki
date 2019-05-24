@@ -31,3 +31,18 @@
 * Transformações de imagens
 * Filtragem espacial
 * Prática de programação com Python
+
+## Aula 02 (31/05)
+### Leituras recomendadas 
+
+### Vídeos recomendados
+
+### Tópicos
+
+## Aula 03 (01/06)
+### Leituras recomendadas 
+
+### Vídeos recomendados
+
+### Tópicos
+
