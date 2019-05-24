@@ -32,12 +32,14 @@
 * Filtragem espacial
 * Prática de programação com Python
 
+
 ## Aula 02 (31/05)
 ### Leituras recomendadas 
 
 ### Vídeos recomendados
 
 ### Tópicos
+
 
 ## Aula 03 (01/06)
 ### Leituras recomendadas 
@@ -46,3 +48,34 @@
 
 ### Tópicos
 
+
+## Aula 04 (08/06)
+### Leituras recomendadas 
+
+### Vídeos recomendados
+
+### Tópicos
+
+
+## Aula 05 (29/06)
+### Leituras recomendadas 
+
+### Vídeos recomendados
+
+### Tópicos
+
+
+## Aula 06 (05/07)
+### Leituras recomendadas 
+
+### Vídeos recomendados
+
+### Tópicos
+
+
+## Aula 07 (06/07)
+### Leituras recomendadas 
+
+### Vídeos recomendados
+
+### Tópicos
