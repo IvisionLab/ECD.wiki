@@ -19,7 +19,7 @@
 [Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb#recent=true)
 
 ### Vídeos recomendados
-[Computer Vision with Intel - Siraj Raval](https://www.youtube.com/watch?v=FZZD4FCvO9c)
+[Computer Vision with Intel](https://www.youtube.com/watch?v=FZZD4FCvO9c)
 
 ### Tópicos
 * Introdução ao reconhecimento de padrões em imagens
@@ -34,9 +34,21 @@
 
 
 ## Aula 02 (31/05)
-### Leituras recomendadas 
+### Leituras recomendadas
+[The mistery of color](https://medium.com/s/story/the-mystery-of-color-e45ab2faa6a4) 
+
+[Feature extraction with OpenCV](https://medium.com/machine-learning-world/feature-extraction-and-similar-image-search-with-opencv-for-newbies-3c59796bf774)
+
+[A take on HOG](https://medium.com/@rehan_ahmad/a-take-on-h-o-g-feature-descriptor-e839ebba1e52)
+
+[Shape context for character recognition](https://medium.com/machine-learning-world/shape-context-descriptor-and-fast-characters-recognition-c031eac726f9)
+
+[Local binary pattern](https://www.pyimagesearch.com/2015/12/07/local-binary-patterns-with-python-opencv/)
+
+[Texture with GLCM](https://gogul09.github.io/software/texture-recognition)
 
 ### Vídeos recomendados
+[How to prepare a data set](https://www.youtube.com/watch?v=0xVqLJe9_CY)
 
 ### Tópicos
 * Introdução a extração de features
@@ -57,9 +69,19 @@
 
 
 ## Aula 03 (01/06)
-### Leituras recomendadas 
+### Leituras recomendadas
+[How to analyze learning](https://towardsdatascience.com/how-to-analyze-learning-short-tour-of-computational-learning-theory-9d93b15fc3e5)
+
+[Perceptron and backpropagation](https://medium.com/@jayeshbahire/perceptron-and-backpropagation-970d752f4e44)
+
+[The math of neural networks](https://medium.com/coinmonks/the-mathematics-of-neural-network-60a112dd3e05)
+
+[Demistifying SVM](https://towardsdatascience.com/demystifying-maths-of-svm-13ccfe00091e)
+
 
 ### Vídeos recomendados
+[How to make an image classifier](https://www.youtube.com/watch?v=cAICT4Al5Ow) 
+
 
 ### Tópicos
 * Reconhecimento de padrões em imagens
@@ -71,8 +93,14 @@
 
 ## Aula 04 (08/06)
 ### Leituras recomendadas 
+[Applied deep learning](https://towardsdatascience.com/applied-deep-learning-part-4-convolutional-neural-networks-584bc134c1e2)
+
+[How to analyze learning](https://towardsdatascience.com/how-to-analyze-learning-short-tour-of-computational-learning-theory-9d93b15fc3e5)
+
+[Transfer learning with deep learning](https://towardsdatascience.com/a-comprehensive-hands-on-guide-to-transfer-learning-with-real-world-applications-in-deep-learning-212bf3b2f27a)
 
 ### Vídeos recomendados
+[Intro to deep learning](https://www.youtube.com/watch?v=vOppzHpvTiQ&list=PL2-dafEMk2A7YdKv4XfKpfbTH5z6rEEj3)
 
 ### Tópicos
 * Redes convolucionais
