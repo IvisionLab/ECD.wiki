@@ -39,7 +39,20 @@
 ### Vídeos recomendados
 
 ### Tópicos
-
+* Introdução a extração de features
+* Cor
+* Paradigma dos universos
+* Espaços de cor
+* Descritores de cor
+* Textura
+* Limitações
+* GLCM
+* LBP
+* Forma
+* Detecção de edges
+* Conceitos de formas
+* Shape context
+* Histograma de gradientes orientados
 
 ## Aula 03 (01/06)
 ### Leituras recomendadas 
