@@ -110,18 +110,16 @@
 
 
 ## Aula 05 (29/06)
-### Leituras recomendadas 
-
-### Vídeos recomendados
-
 ### Tópicos
 * Prática de programação com Python
 
 
 ## Aula 06 (05/07)
 ### Leituras recomendadas 
+[Sliding window search](https://medium.com/@er.ujjwalsaxena/sliding-window-search-to-find-objects-207d00a18497)
 
 ### Vídeos recomendados
+[Object detection with OpenCV](https://www.youtube.com/watch?v=OnWIYI6-4Ss)
 
 ### Tópicos
 * Aula no quadro: Detecção de objetos por janela deslizante
@@ -129,8 +127,10 @@
 
 ## Aula 07 (06/07)
 ### Leituras recomendadas 
+[Yolo at a glance](https://towardsdatascience.com/yolo-you-only-look-once-real-time-object-detection-explained-492dc9230006)
 
 ### Vídeos recomendados
+[You only look once](https://www.youtube.com/watch?v=4eIBisqx9_g)
 
 ### Tópicos
 * Detecção de objetos por CNNs: estudo de caso
