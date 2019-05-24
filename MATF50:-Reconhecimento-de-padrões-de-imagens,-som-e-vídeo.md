@@ -53,6 +53,8 @@
 * Conceitos de formas
 * Shape context
 * Histograma de gradientes orientados
+* Prática de programação com Python
+
 
 ## Aula 03 (01/06)
 ### Leituras recomendadas 
@@ -60,6 +62,11 @@
 ### Vídeos recomendados
 
 ### Tópicos
+* Reconhecimento de padrões em imagens
+* Fundamentos de classificação supervisionada
+* Redes Neurais Artificiais: MLP
+* Support Vector Machine
+* Prática de programação com Python
 
 
 ## Aula 04 (08/06)
@@ -68,6 +75,10 @@
 ### Vídeos recomendados
 
 ### Tópicos
+* Redes convolucionais
+* Principais componentes
+* Alguns tipos de redes convolucionais
+* Prática de programação com Python
 
 
 ## Aula 05 (29/06)
@@ -76,6 +87,7 @@
 ### Vídeos recomendados
 
 ### Tópicos
+* Prática de programação com Python
 
 
 ## Aula 06 (05/07)
@@ -84,6 +96,7 @@
 ### Vídeos recomendados
 
 ### Tópicos
+* Aula no quadro: Detecção de objetos por janela deslizante
 
 
 ## Aula 07 (06/07)
@@ -92,6 +105,7 @@
 ### Vídeos recomendados
 
 ### Tópicos
+* Detecção de objetos por CNNs: estudo de caso
 
 
 _Avaliação:_
