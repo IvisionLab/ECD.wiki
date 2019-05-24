@@ -16,6 +16,8 @@
 
 [Pillow documentation](https://pillow.readthedocs.io/en/stable/index.html)
 
+[Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb#recent=true)
+
 ### Vídeos recomendados
 [Computer Vision with Intel - Siraj Raval](https://www.youtube.com/watch?v=FZZD4FCvO9c)
 
