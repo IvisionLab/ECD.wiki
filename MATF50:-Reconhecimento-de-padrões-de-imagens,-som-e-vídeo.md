@@ -14,6 +14,8 @@
 
 [Learn Python in y minutes](https://learnxinyminutes.com/docs/python/)
 
+[Pillow documentation](https://pillow.readthedocs.io/en/stable/index.html)
+
 ### Vídeos recomendados
 [Computer Vision with Intel - Siraj Raval](https://www.youtube.com/watch?v=FZZD4FCvO9c)
 
