@@ -12,6 +12,8 @@
 
 [Image convolution](http://aishack.in/tutorials/image-convolution-examples/)
 
+[Learn Python in y minutes](https://learnxinyminutes.com/docs/python/)
+
 ### Vídeos recomendados
 [Computer Vision with Intel - Siraj Raval](https://www.youtube.com/watch?v=FZZD4FCvO9c)
 
