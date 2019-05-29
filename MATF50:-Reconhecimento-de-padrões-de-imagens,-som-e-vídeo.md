@@ -39,6 +39,8 @@
 
 [OpenCV tutorials](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_tutorials.html)
 
+[Histrogram of oriented gradients](https://scikit-image.org/docs/dev/auto_examples/features_detection/plot_hog.html)
+
 ### Leituras recomendadas
 [The mistery of color](https://medium.com/s/story/the-mystery-of-color-e45ab2faa6a4) 
 
