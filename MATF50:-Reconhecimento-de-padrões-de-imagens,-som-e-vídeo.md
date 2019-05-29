@@ -34,12 +34,13 @@
 
 
 ## Aula 02 (31/05)
-### Leituras recomendadas
-[The mistery of color](https://medium.com/s/story/the-mystery-of-color-e45ab2faa6a4) 
-
+### Tutoriais
 [Colors spaces in OpenCV](https://www.learnopencv.com/color-spaces-in-opencv-cpp-python/)
 
 [OpenCV tutorials](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_tutorials.html)
+
+### Leituras recomendadas
+[The mistery of color](https://medium.com/s/story/the-mystery-of-color-e45ab2faa6a4) 
 
 [Feature extraction with OpenCV](https://medium.com/machine-learning-world/feature-extraction-and-similar-image-search-with-opencv-for-newbies-3c59796bf774)
 
