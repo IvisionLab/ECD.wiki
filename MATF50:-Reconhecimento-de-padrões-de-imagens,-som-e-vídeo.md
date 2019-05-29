@@ -41,18 +41,18 @@
 
 [Histrogram of oriented gradients](https://scikit-image.org/docs/dev/auto_examples/features_detection/plot_hog.html)
 
+[Shape context for character recognition](https://medium.com/machine-learning-world/shape-context-descriptor-and-fast-characters-recognition-c031eac726f9)
+
+[Local binary pattern](https://www.pyimagesearch.com/2015/12/07/local-binary-patterns-with-python-opencv/)
+
+[Texture with GLCM](https://gogul09.github.io/software/texture-recognition)
+
 ### Leituras recomendadas
 [The mistery of color](https://medium.com/s/story/the-mystery-of-color-e45ab2faa6a4) 
 
 [Feature extraction with OpenCV](https://medium.com/machine-learning-world/feature-extraction-and-similar-image-search-with-opencv-for-newbies-3c59796bf774)
 
 [A take on HOG](https://medium.com/@rehan_ahmad/a-take-on-h-o-g-feature-descriptor-e839ebba1e52)
-
-[Shape context for character recognition](https://medium.com/machine-learning-world/shape-context-descriptor-and-fast-characters-recognition-c031eac726f9)
-
-[Local binary pattern](https://www.pyimagesearch.com/2015/12/07/local-binary-patterns-with-python-opencv/)
-
-[Texture with GLCM](https://gogul09.github.io/software/texture-recognition)
 
 ### Vídeos recomendados
 [How to prepare a data set](https://www.youtube.com/watch?v=0xVqLJe9_CY)
