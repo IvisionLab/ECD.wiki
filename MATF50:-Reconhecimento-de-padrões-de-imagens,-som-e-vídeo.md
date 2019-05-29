@@ -34,7 +34,7 @@
 
 
 ## Aula 02 (31/05)
-### Tutoriais
+### Documentações com examples de código
 [Colors spaces in OpenCV](https://www.learnopencv.com/color-spaces-in-opencv-cpp-python/)
 
 [OpenCV tutorials](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_tutorials.html)
