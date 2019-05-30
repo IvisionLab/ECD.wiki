@@ -4,6 +4,8 @@
 
 [Brief history of computer vision](https://hackernoon.com/a-brief-history-of-computer-vision-and-convolutional-neural-networks-8fe8aacc79f3)
 
+[What's easy and hard in AI and CV these days?](https://medium.com/@CharlesOllion/whats-easy-hard-in-ai-computer-vision-these-days-e7679b9f7db7)
+
 [Basic image processing tutorial](https://medium.com/@mrolarik/basic-image-processing-tutorial-88be64dca19d)
 
 [Image Pre-processing](https://towardsdatascience.com/image-pre-processing-c1aec0be3edf)
