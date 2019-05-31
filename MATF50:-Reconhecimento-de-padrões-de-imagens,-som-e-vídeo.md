@@ -78,6 +78,23 @@
 
 
 ## Aula 03 (01/06)
+### Documentações com exemplos de código
+[Datasets with scikit-learn](https://scikit-learn.org/0.16/datasets/index.html)
+
+[An introduction to machine learning with scikit-learn](https://scikit-learn.org/0.16/tutorial/basic/tutorial.html#loading-example-dataset)
+
+[H5 py](http://docs.h5py.org/en/stable/quick.html#quick)
+
+[Simple image classifier with SVM](https://www.kaggle.com/halien/simple-image-classifer-with-svm)
+
+[Image Classification using Python and Scikit-learn](https://gogul09.github.io/software/image-classification-python)
+
+[A Beginner’s Guide to Neural Networks in Python](https://www.springboard.com/blog/beginners-guide-neural-network-in-python-scikit-learn-0-18/)
+
+[Introduction to Neural Networks with Scikit-Learn](https://stackabuse.com/introduction-to-neural-networks-with-scikit-learn/)
+
+[Introduction to Neural Networks With Scikit-Learn 2](https://blog.eduonix.com/artificial-intelligence/explore-neural-networks-scikit-learn/)
+
 ### Leituras recomendadas
 [How to analyze learning](https://towardsdatascience.com/how-to-analyze-learning-short-tour-of-computational-learning-theory-9d93b15fc3e5)
 
