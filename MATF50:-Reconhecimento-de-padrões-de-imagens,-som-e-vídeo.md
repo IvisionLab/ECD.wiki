@@ -79,6 +79,10 @@
 
 ## Aula 03 (01/06)
 ### Documentações com exemplos de código
+[Scikit-learn documentation](https://scikit-learn.org/stable/)
+
+[Toy datasets](https://scikit-learn.org/stable/datasets/index.html#toy-datasets)
+
 [Datasets with scikit-learn](https://scikit-learn.org/0.16/datasets/index.html)
 
 [An introduction to machine learning with scikit-learn](https://scikit-learn.org/0.16/tutorial/basic/tutorial.html#loading-example-dataset)
