@@ -95,6 +95,8 @@
 
 [A Beginner’s Guide to Neural Networks in Python](https://www.springboard.com/blog/beginners-guide-neural-network-in-python-scikit-learn-0-18/)
 
+[Neural Networks with scikit](https://www.python-course.eu/neural_networks_with_scikit.php)
+
 [Introduction to Neural Networks with Scikit-Learn](https://stackabuse.com/introduction-to-neural-networks-with-scikit-learn/)
 
 [Introduction to Neural Networks With Scikit-Learn 2](https://blog.eduonix.com/artificial-intelligence/explore-neural-networks-scikit-learn/)
@@ -140,6 +142,9 @@
 
 
 ## Aula 05 (29/06)
+### Documentação com exemplos de código
+[Face detection with a webcam](https://realpython.com/face-detection-in-python-using-a-webcam/)
+
 ### Tópicos
 * Prática de programação com Python
 
