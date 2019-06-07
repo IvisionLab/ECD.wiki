@@ -124,12 +124,19 @@
 
 
 ## Aula 04 (08/06)
+### Documentações com exemplos de código
+[Keras, Eager and TF 2.0](http://adventuresinmachinelearning.com/keras-eager-and-tensorflow-2-0-a-new-tf-paradigm/)
+
+[How is a CNN learn invariant features?](https://www.quora.com/How-is-a-convolutional-neural-network-able-to-learn-invariant-features)
+
 ### Leituras recomendadas 
 [Applied deep learning](https://towardsdatascience.com/applied-deep-learning-part-4-convolutional-neural-networks-584bc134c1e2)
 
 [How to analyze learning](https://towardsdatascience.com/how-to-analyze-learning-short-tour-of-computational-learning-theory-9d93b15fc3e5)
 
 [Transfer learning with deep learning](https://towardsdatascience.com/a-comprehensive-hands-on-guide-to-transfer-learning-with-real-world-applications-in-deep-learning-212bf3b2f27a)
+
+
 
 ### Vídeos recomendados
 [Intro to deep learning](https://www.youtube.com/watch?v=vOppzHpvTiQ&list=PL2-dafEMk2A7YdKv4XfKpfbTH5z6rEEj3)
