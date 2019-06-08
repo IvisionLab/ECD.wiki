@@ -110,6 +110,8 @@
 
 [Demistifying SVM](https://towardsdatascience.com/demystifying-maths-of-svm-13ccfe00091e)
 
+[Deep neural network from scratch (MUITO BOM!!!)](https://matrices.io/deep-neural-network-from-scratch/)
+
 
 ### Vídeos recomendados
 [How to make an image classifier](https://www.youtube.com/watch?v=cAICT4Al5Ow) 
@@ -136,7 +138,7 @@
 
 [Transfer learning with deep learning](https://towardsdatascience.com/a-comprehensive-hands-on-guide-to-transfer-learning-with-real-world-applications-in-deep-learning-212bf3b2f27a)
 
-
+[Convolutional neural network (com animações)](https://towardsdatascience.com/applied-deep-learning-part-4-convolutional-neural-networks-584bc134c1e2)
 
 ### Vídeos recomendados
 [Intro to deep learning](https://www.youtube.com/watch?v=vOppzHpvTiQ&list=PL2-dafEMk2A7YdKv4XfKpfbTH5z6rEEj3)
