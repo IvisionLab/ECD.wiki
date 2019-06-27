@@ -156,6 +156,15 @@
 ### Documentação com exemplos de código
 [Face detection with a webcam](https://realpython.com/face-detection-in-python-using-a-webcam/)
 
+[Keras documentation](https://keras.io/)
+
+[Keras Tutorial - 11 lines](https://adventuresinmachinelearning.com/keras-tutorial-cnn-11-lines/)
+
+[Shapes, units, batch size, etc](https://stackoverflow.com/questions/44747343/keras-input-explanation-input-shape-units-batch-size-dim-etc)
+
+[Difference between batch and epoch](https://machinelearningmastery.com/difference-between-a-batch-and-an-epoch/)
+
+
 ### Tópicos
 * Prática de programação com Python
 
