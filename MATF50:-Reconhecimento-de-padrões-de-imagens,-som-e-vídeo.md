@@ -192,6 +192,8 @@
 
 [YOLO practical guide](https://www.analyticsvidhya.com/blog/2018/12/practical-guide-object-detection-yolo-framewor-python/)
 
+[YOLO código](https://github.com/philipperemy/yolo-9000)
+
 ### Vídeos recomendados
 [You only look once](https://www.youtube.com/watch?v=4eIBisqx9_g)
 
