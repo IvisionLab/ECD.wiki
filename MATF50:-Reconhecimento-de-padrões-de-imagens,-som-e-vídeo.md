@@ -182,13 +182,24 @@
 
 ## Aula 07 (06/07)
 ### Leituras recomendadas 
+[Artigo original do YOLO no CVPR](https://arxiv.org/pdf/1506.02640v5.pdf)
+
+[Artigo YOLO versão 3](https://pjreddie.com/media/files/papers/YOLOv3.pdf)
+
 [Yolo at a glance](https://towardsdatascience.com/yolo-you-only-look-once-real-time-object-detection-explained-492dc9230006)
+
+[An introduction to YOLO implementation](https://towardsdatascience.com/an-introduction-to-implementing-the-yolo-algorithm-for-multi-object-detection-in-images-99cf240539)
+
+[YOLO practical guide](https://www.analyticsvidhya.com/blog/2018/12/practical-guide-object-detection-yolo-framewor-python/)
 
 ### Vídeos recomendados
 [You only look once](https://www.youtube.com/watch?v=4eIBisqx9_g)
 
 ### Tópicos
-* Detecção de objetos por CNNs: estudo de caso
+* Detecção de objetos por CNNs: o caso Yolo
 
 
 _Avaliação:_
+A partir do código do Yolo encontrado aqui (CPU): [YOLO código](https://github.com/philipperemy/yolo-9000)
+
+
